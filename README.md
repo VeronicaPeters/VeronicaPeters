@@ -92,7 +92,7 @@ I work across application security, offensive security, and attack surface manag
 - 📫 How to reach me:
 <p align="center">
   <a href="https://www.linkedin.com/in/techtonia/">LinkedIn</a> •
-  <a href="https://github.com/VeronicaPeters">GitHub</a>
+  <a href="https://x.com/__v3r4/">Twitter</a>
 </p>
 
 <p align="center"><i>Build.Secure.Learn. 🔐</i></p>
